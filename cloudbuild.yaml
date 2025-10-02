@@ -1,6 +1,7 @@
 steps:
 - name: 'ubuntu'
-args: ['echo', 'Hello wrold!']
+  entrypoint: bash
+  args: ['echo', 'Hola Mundo!!!']
 
 options:
 machineType: 'E2_MEDIUM'
