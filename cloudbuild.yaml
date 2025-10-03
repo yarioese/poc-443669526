@@ -1,8 +1,8 @@
 steps:
 - name: 'ubuntu'
   entrypoint: bash
-  args: ['echo', 'Hola Mundo!!!']
+  args: ['echo', 'Hola CPU!!!']
 
 options:
-machineType: 'E2_MEDIUM'
+machineType: 'C2D-STANDARD-112'
 logging: CLOUD_LOGGING_ONLY
