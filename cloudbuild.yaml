@@ -4,5 +4,5 @@ steps:
   args: ['echo', 'Hola CPU!!!']
 
 options:
-machineType: 'C2D-STANDARD-112'
-logging: CLOUD_LOGGING_ONLY
+  machineType: 'C2D-STANDARD-112'
+  logging: CLOUD_LOGGING_ONLY
